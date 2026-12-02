@@ -1,0 +1,10 @@
+# G9-only dependencies. Exact versions from the completed G9 environment were not recorded.
+# Install CUDA-compatible PyTorch separately.
+transformers
+peft
+accelerate
+datasets
+evaluate
+rouge-score
+numpy
+pandas

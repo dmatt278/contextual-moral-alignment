@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.ipynb_checkpoints/
+.DS_Store
+runs/
+MIC.csv
+social-chem-101.v1.0.tsv
+*.safetensors
+*.pt
+*.bin
+*.ckpt
+
+results/
